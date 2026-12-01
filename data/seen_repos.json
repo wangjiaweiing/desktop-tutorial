@@ -3,9 +3,17 @@
   "first_seen": "2026-10-25",
   "category": "桌面应用"
  },
+ "4lwayz/portwatch-vi": {
+  "first_seen": "2026-12-01",
+  "category": "游戏开发"
+ },
  "521xueweihan/HelloGitHub": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "AFK-surf/xnulinux": {
+  "first_seen": "2026-12-01",
+  "category": "其他"
  },
  "ARahim3/DigUp": {
   "first_seen": "2026-10-25",
@@ -43,6 +51,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "EL4CTEO/fast-anything": {
+  "first_seen": "2026-12-01",
+  "category": "命令行工具"
+ },
  "EbookFoundation/free-programming-books": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
@@ -51,9 +63,17 @@
   "first_seen": "2026-11-10",
   "category": "游戏开发"
  },
+ "Eynnzerr/TelemetryCleaner": {
+  "first_seen": "2026-12-01",
+  "category": "安全"
+ },
  "Fei2411/DS-Bot": {
   "first_seen": "2026-10-30",
   "category": "AI/机器学习"
+ },
+ "FrigadeHQ/yogurt": {
+  "first_seen": "2026-12-01",
+  "category": "桌面应用"
  },
  "Gathin23/cleanyourtv": {
   "first_seen": "2026-10-25",
@@ -159,9 +179,17 @@
   "first_seen": "2026-10-25",
   "category": "爬虫/自动化"
  },
+ "ProjectLeonida/mandy": {
+  "first_seen": "2026-12-01",
+  "category": "游戏开发"
+ },
  "QingYunA/answer-me-with-html": {
   "first_seen": "2026-10-30",
   "category": "AI/机器学习"
+ },
+ "Reukix/Reloc": {
+  "first_seen": "2026-12-01",
+  "category": "移动开发"
  },
  "RoutineMiku/apkstart": {
   "first_seen": "2026-11-21",
@@ -214,6 +242,10 @@
  "alchaincyf/huashu-art-motion": {
   "first_seen": "2026-10-25",
   "category": "设计/UI"
+ },
+ "alesha-pro/llm.asm": {
+  "first_seen": "2026-12-01",
+  "category": "AI/机器学习"
  },
  "amosblomqvist/learnharness": {
   "first_seen": "2026-11-10",
@@ -443,6 +475,10 @@
   "first_seen": "2026-10-25",
   "category": "其他"
  },
+ "jamesondh/chimera-vocal-synth": {
+  "first_seen": "2026-12-01",
+  "category": "其他"
+ },
  "janestreet/agent_skills": {
   "first_seen": "2026-11-12",
   "category": "AI/机器学习"
@@ -450,6 +486,10 @@
  "jaywcjlove/awesome-mac": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "jhaizhou-ops/S2Arm": {
+  "first_seen": "2026-12-01",
+  "category": "游戏开发"
  },
  "jhaizhou-ops/d2r-mobile": {
   "first_seen": "2026-10-28",
@@ -599,6 +639,10 @@
   "first_seen": "2026-10-25",
   "category": "设计/UI"
  },
+ "nexu-io/opengame": {
+  "first_seen": "2026-12-01",
+  "category": "游戏开发"
+ },
  "nilbuild/developer-roadmap": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
@@ -666,6 +710,10 @@
  "pengchujin/aerial-tv": {
   "first_seen": "2026-10-26",
   "category": "移动开发"
+ },
+ "pithings/unkernel": {
+  "first_seen": "2026-12-01",
+  "category": "其他"
  },
  "practical-tutorials/project-based-learning": {
   "first_seen": "2026-10-25",
@@ -742,6 +790,10 @@
  "shader-effects-inc/shaders": {
   "first_seen": "2026-10-25",
   "category": "前端开发"
+ },
+ "shanselman/gputaskman": {
+  "first_seen": "2026-12-01",
+  "category": "命令行工具"
  },
  "sherlock-project/sherlock": {
   "first_seen": "2026-11-10",
@@ -838,6 +890,14 @@
  "torvalds/linux": {
   "first_seen": "2026-10-25",
   "category": "其他"
+ },
+ "trustno1-coder/VIctory-NVIDIA": {
+  "first_seen": "2026-12-01",
+  "category": "游戏开发"
+ },
+ "tt-a1i/archify": {
+  "first_seen": "2026-12-01",
+  "category": "AI/机器学习"
  },
  "twbs/bootstrap": {
   "first_seen": "2026-10-25",

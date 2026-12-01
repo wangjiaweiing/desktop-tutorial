@@ -1225,5 +1225,95 @@
   "summary": "Node.js 验证流程工作台，提供本地 Web 任务队列与浏览器表单交互，面向教学与授权流程测试。",
   "usage": "克隆后 npm ci 安装依赖启动",
   "by": "agent"
+ },
+ "tt-a1i/archify": {
+  "category": "AI/机器学习",
+  "summary": "把想法或代码库变成可交互的架构图和单页说明的 AI 技能，支持 10 种图表与 PR 讲解。",
+  "usage": "安装为 Claude Code 技能后直接调用",
+  "by": "agent"
+ },
+ "trustno1-coder/VIctory-NVIDIA": {
+  "category": "游戏开发",
+  "summary": "针对 NVIDIA 显卡优化的 Xbox Series 游戏兼容层，支持 DLSS 与帧生成提帧。",
+  "usage": "按文档准备游戏文件后启动",
+  "by": "agent"
+ },
+ "4lwayz/portwatch-vi": {
+  "category": "游戏开发",
+  "summary": "追踪 GTA VI 社区 PC 移植进展的资讯站，每 3 小时刷新各项目进度与障碍。",
+  "usage": "浏览器打开 GitHub Pages 站点",
+  "by": "agent"
+ },
+ "EL4CTEO/fast-anything": {
+  "category": "命令行工具",
+  "summary": "找出应用中最慢的少数函数交给 AI 改写成 Rust，验证结果一致后自动替换。",
+  "usage": "全局安装后运行 fast-anything go",
+  "by": "agent"
+ },
+ "pithings/unkernel": {
+  "category": "其他",
+  "summary": "把真实 Linux 内核编译成 WebAssembly，浏览器打开即得可联网装包的 shell。",
+  "usage": "浏览器打开官网页面即可体验",
+  "by": "agent"
+ },
+ "AFK-surf/xnulinux": {
+  "category": "其他",
+  "summary": "把 macOS 的 XNU 内核作为模块加载进 arm64 Linux，原生跑 macOS 程序无需虚拟机。",
+  "usage": "在 arm64 Linux 加载内核模块",
+  "by": "agent"
+ },
+ "Eynnzerr/TelemetryCleaner": {
+  "category": "安全",
+  "summary": "免 Root 清理国行安卓预装的运营商数据收集组件，查看权限并批量卸载或恢复。",
+  "usage": "装 Shizuku 后打开应用扫描清理",
+  "by": "agent"
+ },
+ "alesha-pro/llm.asm": {
+  "category": "AI/机器学习",
+  "summary": "纯 x86-64 汇编写的 Qwen3 推理、裸机系统和 GPT 训练器，零依赖体积仅数十 KB。",
+  "usage": "按 README 用 NASM 编译运行",
+  "by": "agent"
+ },
+ "jhaizhou-ops/S2Arm": {
+  "category": "游戏开发",
+  "summary": "把自有的 Switch 游戏重编译为 ARM64，原生运行在 iPhone、iPad 和 Mac 上。",
+  "usage": "装启动器后用数据线传游戏到手机",
+  "by": "agent"
+ },
+ "nexu-io/opengame": {
+  "category": "游戏开发",
+  "summary": "开源游戏开发智能体，把编码 Agent 变成 Unity/Unreal 工作室，一键生成并发布小游戏。",
+  "usage": "按 Quick Start 指引配置运行",
+  "by": "agent"
+ },
+ "Reukix/Reloc": {
+  "category": "移动开发",
+  "summary": "iPhone 本机虚拟外设定位模拟工具，免越狱免电脑即可向系统注入 GPS 坐标。",
+  "usage": "打开应用地图选点后开始定位",
+  "by": "agent"
+ },
+ "FrigadeHQ/yogurt": {
+  "category": "桌面应用",
+  "summary": "本地运行的 AI 会议记录工具，无需机器人入会，录音转写总结全在本机完成。",
+  "usage": "下载安装后授权麦克风即可使用",
+  "by": "agent"
+ },
+ "shanselman/gputaskman": {
+  "category": "命令行工具",
+  "summary": "终端 GPU 任务管理器，按进程显示显存与引擎占用，还能拆解模型权重和 KV 缓存。",
+  "usage": "终端运行 gputaskman 查看占用",
+  "by": "agent"
+ },
+ "ProjectLeonida/mandy": {
+  "category": "游戏开发",
+  "summary": "GTA VI 主机版 PC 移植项目，重编译主机代码并在 Windows 上原生运行游戏。",
+  "usage": "按文档准备游戏副本后编译运行",
+  "by": "agent"
+ },
+ "jamesondh/chimera-vocal-synth": {
+  "category": "其他",
+  "summary": "浏览器里的物理建模歌声合成器，用模拟声道替代采样与神经网络，可唱可说。",
+  "usage": "浏览器打开网页版即可创作",
+  "by": "agent"
  }
 }
