@@ -1315,5 +1315,95 @@
   "summary": "浏览器里的物理建模歌声合成器，用模拟声道替代采样与神经网络，可唱可说。",
   "usage": "浏览器打开网页版即可创作",
   "by": "agent"
+ },
+ "wrong-nebula/sculta": {
+  "category": "AI/机器学习",
+  "summary": "纯 Rust 无头 3D 建模引擎，用声明式脚本做布尔运算，供 AI 智能体经 CLI 或 MCP 调用。",
+  "usage": "按文档编译后通过 CLI 或 MCP 调用",
+  "by": "agent"
+ },
+ "larpcity/larp": {
+  "category": "游戏开发",
+  "summary": "Xbox Series 游戏到 Windows 的 D3D12 兼容层，用自有游戏文件在 PC 上原生运行主机游戏。",
+  "usage": "按文档准备游戏文件后启动 larp.exe",
+  "by": "agent"
+ },
+ "microsoft/FreeHand": {
+  "category": "AI/机器学习",
+  "summary": "极简智能体框架，只给模型一个 bash 工具和约 200 词提示，让模型自管上下文并计量成本耗时。",
+  "usage": "装好后配好前沿模型即可运行",
+  "by": "agent"
+ },
+ "nvdriver/nvdriver": {
+  "category": "其他",
+  "summary": "纯 Rust 编写的开源 Linux 内核 NVIDIA 显卡驱动，目标是在核心功能上替代英伟达闭源驱动。",
+  "usage": "按 README 用 Rust 工具链编译加载",
+  "by": "agent"
+ },
+ "mxhm11cr/WSM": {
+  "category": "桌面应用",
+  "summary": "把 macOS 应用搬到 Windows 桌面的子系统，后台托管虚拟 macOS，应用窗口接入任务栏并共享剪贴板。",
+  "usage": "按文档装好运行时后添加 Mac 应用",
+  "by": "agent"
+ },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "category": "AI/机器学习",
+  "summary": "编码智能体技能，把任务拆成小块并逐块形式化验证，让 AI 产出可直接上线的代码而非勉强能跑的半成品。",
+  "usage": "安装为编码智能体技能后直接调用",
+  "by": "agent"
+ },
+ "WhiteBr1ck/agy-powertools": {
+  "category": "AI/机器学习",
+  "summary": "Antigravity 本地增强插件，提供界面汉化、上下文与用量监控、多账号切换和会话分支。",
+  "usage": "安装插件后在设置里按需开启",
+  "by": "agent"
+ },
+ "ZiChuanLan/freebie-radar": {
+  "category": "爬虫/自动化",
+  "summary": "自托管的多兴趣信息聚合雷达，定时采集上百个源并用 AI 过滤分级，按频道推送到 Telegram 等工作台。",
+  "usage": "克隆后按文档配置源与推送渠道",
+  "by": "agent"
+ },
+ "RMvdesi/obsidian-prism": {
+  "category": "设计/UI",
+  "summary": "Antigravity 的视觉主题套件，提供四套明暗主题、上下文容量显示、推理力度滑块与像素伙伴等界面元素。",
+  "usage": "安装插件后在主题列表里启用",
+  "by": "agent"
+ },
+ "gary23w/f-ck_data_brokers": {
+  "category": "安全",
+  "summary": "单文件 Python 脚本，自动替你向数据经纪商发送退出和删除请求，把个人信息从这些站点撤回。",
+  "usage": "本地运行脚本按提示选经纪商",
+  "by": "agent"
+ },
+ "INK-Q/agy-fast": {
+  "category": "AI/机器学习",
+  "summary": "Antigravity 的 MCP 加速插件，把高频搜索和多文件编辑合并成批处理，减少智能体轮次与 Token 消耗。",
+  "usage": "安装后重启客户端即可自动生效",
+  "by": "agent"
+ },
+ "baidu/Unlimited-SVG": {
+  "category": "AI/机器学习",
+  "summary": "多模态模型，用 0.5B 激活参数把任意图像重绘成结构化、可编辑的 SVG，降低长上下文生成成本。",
+  "usage": "按 README 下载模型权重推理",
+  "by": "agent"
+ },
+ "pierridotite/mobile-agent-testers": {
+  "category": "移动开发",
+  "summary": "用 20 个 AI 测试员在手机模拟器上并行测移动应用，自动发现流程中断、翻译、布局和无障碍问题。",
+  "usage": "按文档配置 Runner 后提交 PR 触发",
+  "by": "agent"
+ },
+ "xikhar/papercraft": {
+  "category": "AI/机器学习",
+  "summary": "编码智能体技能，把网页、游戏和动画做成手工立体纸艺风格，带折纸光影与移轴微距的视觉样式。",
+  "usage": "安装为智能体技能后描述要做的页面",
+  "by": "agent"
+ },
+ "HKUDS/Game-Anything": {
+  "category": "学习资源",
+  "summary": "把想学的知识变成可交互游戏的教育平台，让用户在游戏决策和即时反馈中掌握概念。",
+  "usage": "按 Quick Start 配置后打开网页",
+  "by": "agent"
  }
 }

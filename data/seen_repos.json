@@ -47,6 +47,10 @@
   "first_seen": "2026-11-11",
   "category": "爬虫/自动化"
  },
+ "DeadInternetStudios/100x-engineer-skill": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
+ },
  "DietrichGebert/ponytail": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -87,6 +91,10 @@
   "first_seen": "2026-10-25",
   "category": "数据分析"
  },
+ "HKUDS/Game-Anything": {
+  "first_seen": "2026-12-09",
+  "category": "学习资源"
+ },
  "Hack-with-Github/Awesome-Hacking": {
   "first_seen": "2026-10-28",
   "category": "安全"
@@ -98,6 +106,10 @@
  "Hut-hzf/ung220z-tool": {
   "first_seen": "2026-11-26",
   "category": "安全"
+ },
+ "INK-Q/agy-fast": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
  },
  "ItsNotRexed/Leonida": {
   "first_seen": "2026-11-23",
@@ -187,6 +199,10 @@
   "first_seen": "2026-10-30",
   "category": "AI/机器学习"
  },
+ "RMvdesi/obsidian-prism": {
+  "first_seen": "2026-12-09",
+  "category": "设计/UI"
+ },
  "Reukix/Reloc": {
   "first_seen": "2026-12-01",
   "category": "移动开发"
@@ -223,6 +239,10 @@
   "first_seen": "2026-10-25",
   "category": "设计/UI"
  },
+ "WhiteBr1ck/agy-powertools": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
+ },
  "XinaTian/MROffice": {
   "first_seen": "2026-11-26",
   "category": "前端开发"
@@ -230,6 +250,10 @@
  "Zagitta/gpu-unlock": {
   "first_seen": "2026-10-26",
   "category": "其他"
+ },
+ "ZiChuanLan/freebie-radar": {
+  "first_seen": "2026-12-09",
+  "category": "爬虫/自动化"
  },
  "addyosmani/agent-skills": {
   "first_seen": "2026-10-25",
@@ -294,6 +318,10 @@
  "axios/axios": {
   "first_seen": "2026-10-25",
   "category": "前端开发"
+ },
+ "baidu/Unlimited-SVG": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
  },
  "browser-use/browser-use": {
   "first_seen": "2026-10-25",
@@ -398,6 +426,10 @@
  "garrytan/gstack": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
+ },
+ "gary23w/f-ck_data_brokers": {
+  "first_seen": "2026-12-09",
+  "category": "安全"
  },
  "getify/You-Dont-Know-JS": {
   "first_seen": "2026-11-10",
@@ -535,6 +567,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "larpcity/larp": {
+  "first_seen": "2026-12-09",
+  "category": "游戏开发"
+ },
  "lemomo-ai/lemo-opuscar": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -561,6 +597,10 @@
  },
  "mdiri-ai/SoduWork": {
   "first_seen": "2026-11-21",
+  "category": "AI/机器学习"
+ },
+ "microsoft/FreeHand": {
+  "first_seen": "2026-12-09",
   "category": "AI/机器学习"
  },
  "microsoft/PowerToys": {
@@ -623,6 +663,10 @@
   "first_seen": "2026-10-25",
   "category": "前端开发"
  },
+ "mxhm11cr/WSM": {
+  "first_seen": "2026-12-09",
+  "category": "桌面应用"
+ },
  "n8n-io/n8n": {
   "first_seen": "2026-10-25",
   "category": "爬虫/自动化"
@@ -650,6 +694,10 @@
  "nodejs/node": {
   "first_seen": "2026-10-25",
   "category": "后端/服务端"
+ },
+ "nvdriver/nvdriver": {
+  "first_seen": "2026-12-09",
+  "category": "其他"
  },
  "obra/superpowers": {
   "first_seen": "2026-10-25",
@@ -709,6 +757,10 @@
  },
  "pengchujin/aerial-tv": {
   "first_seen": "2026-10-26",
+  "category": "移动开发"
+ },
+ "pierridotite/mobile-agent-testers": {
+  "first_seen": "2026-12-09",
   "category": "移动开发"
  },
  "pithings/unkernel": {
@@ -935,6 +987,10 @@
   "first_seen": "2026-10-25",
   "category": "设计/UI"
  },
+ "wrong-nebula/sculta": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
+ },
  "x1xhlol/system-prompts-and-models-of-ai-tools": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -946,6 +1002,10 @@
  "xiaoyang111222/cn-math-taxonomy": {
   "first_seen": "2026-10-30",
   "category": "学习资源"
+ },
+ "xikhar/papercraft": {
+  "first_seen": "2026-12-09",
+  "category": "AI/机器学习"
  },
  "yihui-dev/awesome-opus5-5-videos": {
   "first_seen": "2026-10-25",
