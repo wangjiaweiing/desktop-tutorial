@@ -1405,5 +1405,95 @@
   "summary": "把想学的知识变成可交互游戏的教育平台，让用户在游戏决策和即时反馈中掌握概念。",
   "usage": "按 Quick Start 配置后打开网页",
   "by": "agent"
+ },
+ "heygen-com/hyperframes": {
+  "category": "AI/机器学习",
+  "summary": "开源AI视频编辑器，用HTML写视频再渲染成MP4，支持智能体按句修改片段。",
+  "usage": "装好Studio或用CLI写HTML渲染",
+  "by": "agent"
+ },
+ "pingdotgg/t3code": {
+  "category": "AI/机器学习",
+  "summary": "编码智能体的开源控制台，在本机跑各类agent，可用桌面、网页或手机统一操控。",
+  "usage": "本机装好后用桌面或手机连接",
+  "by": "agent"
+ },
+ "tiann/iDroid": {
+  "category": "移动开发",
+  "summary": "在安卓普通App里原生运行未修改的iOS，无需root、刷机或CPU模拟，速度接近原生。",
+  "usage": "下载APK安装后打开",
+  "by": "agent"
+ },
+ "skuza-oss/vodka": {
+  "category": "游戏开发",
+  "summary": "Windows上的Xbox Series兼容层分支，用自带游戏文件在PC上跑主机游戏，主打高帧率。",
+  "usage": "按文档备好游戏文件后启动",
+  "by": "agent"
+ },
+ "rokartur/rscode": {
+  "category": "桌面应用",
+  "summary": "用Rust在GPUI上重写的VS Code，界面、快捷键和扩展API保持一致，扩展在Bun宿主运行。",
+  "usage": "下载对应系统版本即可",
+  "by": "agent"
+ },
+ "LewisOrton/tailremote": {
+  "category": "桌面应用",
+  "summary": "超低延迟远程桌面，主机仅0.5MB，经Tailscale或局域网串流，浏览器里就能看。",
+  "usage": "两端装好后经Tailscale连接",
+  "by": "agent"
+ },
+ "walidboulanouar/freefall": {
+  "category": "AI/机器学习",
+  "summary": "macOS上的开源语音加屏幕智能体，边说边操作，可接OpenAI、Gemini或本地模型。",
+  "usage": "按官网一行命令安装即可",
+  "by": "agent"
+ },
+ "51bodila/all-uncensored-ai": {
+  "category": "AI/机器学习",
+  "summary": "一条命令在本机或手机部署无审查大模型，自动检测设备、挑选模型并在Ollama安装调优。",
+  "usage": "运行一条命令按提示选择",
+  "by": "agent"
+ },
+ "Lemxy/WinRust": {
+  "category": "桌面应用",
+  "summary": "用Rust重写的Windows外壳，替换任务栏、文件管理器、搜索和任务管理器，体积小巧可回退。",
+  "usage": "下载安装exe一键替换",
+  "by": "agent"
+ },
+ "google/anneal": {
+  "category": "其他",
+  "summary": "用Lean 4为Rust程序做形式化验证，比对程序、规格与证明，产出可读的证明凭据。",
+  "usage": "按文档给出程序、规格和证明",
+  "by": "agent"
+ },
+ "RitOnchain/awesome-claude-trading": {
+  "category": "学习资源",
+  "summary": "用Claude学量化交易的课程与资源清单，含学习路线、44个策略、回测和链上交易资料。",
+  "usage": "打开仓库按学习地图阅读",
+  "by": "agent"
+ },
+ "Nwflower/Reims-Go": {
+  "category": "桌面应用",
+  "summary": "Windows上开箱即用的macOS虚拟机启动器，带显卡图形加速，支持剪贴板共享和拖拽传文件。",
+  "usage": "下载后一键安装并创建虚拟机",
+  "by": "agent"
+ },
+ "openai/mcpfs": {
+  "category": "其他",
+  "summary": "把MCP服务器映射成只读文件系统，可用普通Unix工具读资源，或把工具当命令执行。",
+  "usage": "按文档用Cargo编译后挂载",
+  "by": "agent"
+ },
+ "51bodila/quant-trading-math": {
+  "category": "数据分析",
+  "summary": "量化交易数学函数库，10级50个公式配可导入的Python实现和单测，也能作MCP服务。",
+  "usage": "pip安装后import qtmath",
+  "by": "agent"
+ },
+ "clipy-recorder/clipy": {
+  "category": "AI/机器学习",
+  "summary": "开源AI原生录屏工具，录完自动给智能体转录文本、关键时刻和截图，便于复现问题。",
+  "usage": "装Chrome扩展或桌面端录制",
+  "by": "agent"
  }
 }

@@ -7,6 +7,14 @@
   "first_seen": "2026-12-01",
   "category": "游戏开发"
  },
+ "51bodila/all-uncensored-ai": {
+  "first_seen": "2026-12-16",
+  "category": "AI/机器学习"
+ },
+ "51bodila/quant-trading-math": {
+  "first_seen": "2026-12-16",
+  "category": "数据分析"
+ },
  "521xueweihan/HelloGitHub": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
@@ -159,9 +167,17 @@
   "first_seen": "2026-11-21",
   "category": "安全"
  },
+ "Lemxy/WinRust": {
+  "first_seen": "2026-12-16",
+  "category": "桌面应用"
+ },
  "Leonxlnx/taste-skill": {
   "first_seen": "2026-10-25",
   "category": "设计/UI"
+ },
+ "LewisOrton/tailremote": {
+  "first_seen": "2026-12-16",
+  "category": "桌面应用"
  },
  "Louis-CFM/coucou": {
   "first_seen": "2026-10-25",
@@ -187,6 +203,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "Nwflower/Reims-Go": {
+  "first_seen": "2026-12-16",
+  "category": "桌面应用"
+ },
  "Panniantong/Agent-Reach": {
   "first_seen": "2026-10-25",
   "category": "爬虫/自动化"
@@ -206,6 +226,10 @@
  "Reukix/Reloc": {
   "first_seen": "2026-12-01",
   "category": "移动开发"
+ },
+ "RitOnchain/awesome-claude-trading": {
+  "first_seen": "2026-12-16",
+  "category": "学习资源"
  },
  "RoutineMiku/apkstart": {
   "first_seen": "2026-11-21",
@@ -335,6 +359,10 @@
   "first_seen": "2026-10-25",
   "category": "桌面应用"
  },
+ "clipy-recorder/clipy": {
+  "first_seen": "2026-12-16",
+  "category": "AI/机器学习"
+ },
  "codecrafters-io/build-your-own-x": {
   "first_seen": "2026-11-10",
   "category": "学习资源"
@@ -463,6 +491,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "google/anneal": {
+  "first_seen": "2026-12-16",
+  "category": "其他"
+ },
  "hacksider/Deep-Live-Cam": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -482,6 +514,10 @@
  "heydamir/unslop": {
   "first_seen": "2026-11-10",
   "category": "设计/UI"
+ },
+ "heygen-com/hyperframes": {
+  "first_seen": "2026-12-16",
+  "category": "AI/机器学习"
  },
  "huami1314/GestaltX": {
   "first_seen": "2026-11-21",
@@ -727,6 +763,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "openai/mcpfs": {
+  "first_seen": "2026-12-16",
+  "category": "其他"
+ },
  "openclaw/openclaw": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -762,6 +802,10 @@
  "pierridotite/mobile-agent-testers": {
   "first_seen": "2026-12-09",
   "category": "移动开发"
+ },
+ "pingdotgg/t3code": {
+  "first_seen": "2026-12-16",
+  "category": "AI/机器学习"
  },
  "pithings/unkernel": {
   "first_seen": "2026-12-01",
@@ -815,6 +859,10 @@
   "first_seen": "2026-10-25",
   "category": "学习资源"
  },
+ "rokartur/rscode": {
+  "first_seen": "2026-12-16",
+  "category": "桌面应用"
+ },
  "ruanyf/weekly": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
@@ -858,6 +906,10 @@
  "simplexai-labs/linger": {
   "first_seen": "2026-11-26",
   "category": "AI/机器学习"
+ },
+ "skuza-oss/vodka": {
+  "first_seen": "2026-12-16",
+  "category": "游戏开发"
  },
  "stablyai/orca": {
   "first_seen": "2026-10-25",
@@ -939,6 +991,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "tiann/iDroid": {
+  "first_seen": "2026-12-16",
+  "category": "移动开发"
+ },
  "torvalds/linux": {
   "first_seen": "2026-10-25",
   "category": "其他"
@@ -978,6 +1034,10 @@
  "vinta/awesome-python": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "walidboulanouar/freefall": {
+  "first_seen": "2026-12-16",
+  "category": "AI/机器学习"
  },
  "wangzan101/Mika": {
   "first_seen": "2026-11-10",
