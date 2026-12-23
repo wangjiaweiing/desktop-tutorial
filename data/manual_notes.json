@@ -1495,5 +1495,77 @@
   "summary": "开源AI原生录屏工具，录完自动给智能体转录文本、关键时刻和截图，便于复现问题。",
   "usage": "装Chrome扩展或桌面端录制",
   "by": "agent"
+ },
+ "yangshun/tech-interview-handbook": {
+  "category": "学习资源",
+  "summary": "面向忙碌工程师的免费技术面试备考手册，含精选算法题、Grind 75 清单和简历指南。",
+  "usage": "打开官网按章节刷题复习",
+  "by": "agent"
+ },
+ "anthropics/rattle": {
+  "category": "其他",
+  "summary": "类Rust的依赖类型语言，支持从源码到可执行字节的端到端形式化验证，编译速度快。",
+  "usage": "按文档用编译器构建并验证",
+  "by": "agent"
+ },
+ "the-shop/mitnc": {
+  "category": "其他",
+  "summary": "MIT衍生开源许可证，授予多数人自由使用权利，但明确排除Anthropic及其训练管线。",
+  "usage": "直接引用许可证文本即可",
+  "by": "agent"
+ },
+ "jonathanmuller/NoModem": {
+  "category": "其他",
+  "summary": "把5美元ESP32-S3的Wi-Fi无线电改造成软件定义4G LTE，无需调制解调器和SIM卡即可联网。",
+  "usage": "按文档烧录固件到ESP32-S3",
+  "by": "agent"
+ },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "category": "AI/机器学习",
+  "summary": "本地运行的文本生成整曲音乐模型，基于循环Transformer，推理流式快于播放速度。",
+  "usage": "按文档装权重后本地运行",
+  "by": "agent"
+ },
+ "saadkamal/opensky": {
+  "category": "AI/机器学习",
+  "summary": "开源AI桌面智能体，用语音或文字操控应用与点击，可接ChatGPT、Gemini或本地Ollama。",
+  "usage": "下载安装后登录或填API密钥",
+  "by": "agent"
+ },
+ "azakhary/humanoit": {
+  "category": "设计/UI",
+  "summary": "浏览器里的开源3D角色编辑器，支持体型面部塑形、发丝梳理、服装设计与动画制作。",
+  "usage": "打开网页编辑器即可开始创作",
+  "by": "agent"
+ },
+ "lymvista/DeskDive": {
+  "category": "AI/机器学习",
+  "summary": "Rust写的轻量开源桌面控制工具，提供低延迟截屏与键鼠操作，可接任意模型和MCP。",
+  "usage": "下载单文件二进制后按文档配置",
+  "by": "agent"
+ },
+ "doorlessai/explainer-video": {
+  "category": "设计/UI",
+  "summary": "用纯Three.js和Canvas代码复刻百余种科普频道视觉风格的模板库，可本地渲染1080p视频。",
+  "usage": "作为Skill装入编码智能体后提示生成",
+  "by": "agent"
+ },
+ "sai2fast/zword": {
+  "category": "安全",
+  "summary": "面向AI智能体的逆向工程引擎，秒级反编译整个二进制为带类型的C代码，结论可溯源到字节。",
+  "usage": "安装CLI或用zword-mcp接入智能体",
+  "by": "agent"
+ },
+ "mrnote-ai/MRNote": {
+  "category": "文档/笔记",
+  "summary": "整合笔记、白板与真实Office文件编辑的AI协作工作空间，基于开源编辑器，可替代Notion。",
+  "usage": "下载客户端或打开在线版即用",
+  "by": "agent"
+ },
+ "anomalyco/blood": {
+  "category": "其他",
+  "summary": "系统级编程语言，可编译为原生代码和WebAssembly，主打增量检查、内置测试与模型验证。",
+  "usage": "按官网装编译器后运行blood check",
+  "by": "agent"
  }
 }

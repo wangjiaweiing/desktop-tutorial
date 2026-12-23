@@ -19,6 +19,10 @@
   "first_seen": "2026-10-25",
   "category": "学习资源"
  },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "first_seen": "2026-12-23",
+  "category": "AI/机器学习"
+ },
  "AFK-surf/xnulinux": {
   "first_seen": "2026-12-01",
   "category": "其他"
@@ -311,6 +315,10 @@
   "first_seen": "2026-11-10",
   "category": "AI/机器学习"
  },
+ "anomalyco/blood": {
+  "first_seen": "2026-12-23",
+  "category": "其他"
+ },
  "anomalyco/opencode": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -327,6 +335,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "anthropics/rattle": {
+  "first_seen": "2026-12-23",
+  "category": "其他"
+ },
  "anthropics/skills": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -342,6 +354,10 @@
  "axios/axios": {
   "first_seen": "2026-10-25",
   "category": "前端开发"
+ },
+ "azakhary/humanoit": {
+  "first_seen": "2026-12-23",
+  "category": "设计/UI"
  },
  "baidu/Unlimited-SVG": {
   "first_seen": "2026-12-09",
@@ -398,6 +414,10 @@
  "designfuchen/word-atlas": {
   "first_seen": "2026-11-21",
   "category": "学习资源"
+ },
+ "doorlessai/explainer-video": {
+  "first_seen": "2026-12-23",
+  "category": "设计/UI"
  },
  "earendil-works/pi": {
   "first_seen": "2026-10-25",
@@ -563,6 +583,10 @@
   "first_seen": "2026-10-28",
   "category": "游戏开发"
  },
+ "jonathanmuller/NoModem": {
+  "first_seen": "2026-12-23",
+  "category": "其他"
+ },
  "jwasham/coding-interview-university": {
   "first_seen": "2026-11-10",
   "category": "学习资源"
@@ -622,6 +646,10 @@
  "ly05010419/MacNativeGames": {
   "first_seen": "2026-10-25",
   "category": "游戏开发"
+ },
+ "lymvista/DeskDive": {
+  "first_seen": "2026-12-23",
+  "category": "AI/机器学习"
  },
  "massgravel/Microsoft-Activation-Scripts": {
   "first_seen": "2026-10-25",
@@ -686,6 +714,10 @@
  "mrdoob/three.js": {
   "first_seen": "2026-10-25",
   "category": "前端开发"
+ },
+ "mrnote-ai/MRNote": {
+  "first_seen": "2026-12-23",
+  "category": "文档/笔记"
  },
  "mromidev/claude-animated-shorts": {
   "first_seen": "2026-11-24",
@@ -879,6 +911,14 @@
   "first_seen": "2026-10-25",
   "category": "其他"
  },
+ "saadkamal/opensky": {
+  "first_seen": "2026-12-23",
+  "category": "AI/机器学习"
+ },
+ "sai2fast/zword": {
+  "first_seen": "2026-12-23",
+  "category": "安全"
+ },
  "seedds/nxnative": {
   "first_seen": "2026-10-28",
   "category": "游戏开发"
@@ -987,6 +1027,10 @@
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
  },
+ "the-shop/mitnc": {
+  "first_seen": "2026-12-23",
+  "category": "其他"
+ },
  "thedotmack/claude-mem": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -1066,6 +1110,10 @@
  "xikhar/papercraft": {
   "first_seen": "2026-12-09",
   "category": "AI/机器学习"
+ },
+ "yangshun/tech-interview-handbook": {
+  "first_seen": "2026-12-23",
+  "category": "学习资源"
  },
  "yihui-dev/awesome-opus5-5-videos": {
   "first_seen": "2026-10-25",
