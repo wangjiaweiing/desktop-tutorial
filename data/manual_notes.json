@@ -1567,5 +1567,11 @@
   "summary": "系统级编程语言，可编译为原生代码和WebAssembly，主打增量检查、内置测试与模型验证。",
   "usage": "按官网装编译器后运行blood check",
   "by": "agent"
+ },
+ "Misakago/langcore-live2d-studio": {
+  "category": "设计/UI",
+  "summary": "开源WebGL2 Live2D动画工作台，用摄像头本地面捕驱动角色表情与头部动作，支持桌宠浮窗。",
+  "usage": "浏览器打开公益站或下载桌面端",
+  "by": "agent"
  }
 }
