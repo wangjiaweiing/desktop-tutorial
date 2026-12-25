@@ -1573,5 +1573,35 @@
   "summary": "开源WebGL2 Live2D动画工作台，用摄像头本地面捕驱动角色表情与头部动作，支持桌宠浮窗。",
   "usage": "浏览器打开公益站或下载桌面端",
   "by": "agent"
+ },
+ "future-agi/omega": {
+  "category": "AI/机器学习",
+  "summary": "面向长时运行任务的开源 TypeScript 智能体框架，支持跨会话记忆、崩溃恢复与多智能体团队协作。",
+  "usage": "npm 安装后按文档配置目标与工具",
+  "by": "agent"
+ },
+ "21ar/open-ui": {
+  "category": "设计/UI",
+  "summary": "收录 500 多个应用的两千余种真实界面交互动效，附设计模式指南，供设计与开发复用。",
+  "usage": "打开在线图库按交互类型检索",
+  "by": "agent"
+ },
+ "QwenLM/Qwen-SVG": {
+  "category": "AI/机器学习",
+  "summary": "通义千问开源多模态生成模型，用统一代码表示同时生成矢量图形、文本与音频。",
+  "usage": "下载模型权重按 README 调用推理",
+  "by": "agent"
+ },
+ "codeWithNitish01/OpenUltron": {
+  "category": "桌面应用",
+  "summary": "免费开源语音 AI 助手，支持 Windows 与安卓语音对话，Pilot 可代操作鼠标触屏，可离线运行。",
+  "usage": "下载对应平台安装包启动使用",
+  "by": "agent"
+ },
+ "Bndrwe/bob": {
+  "category": "其他",
+  "summary": "面向 AI 智能体的单文件 3D 建模与渲染引擎，无依赖，含 CPU 路径追踪，速度远超 Blender。",
+  "usage": "单行命令安装后由智能体调用",
+  "by": "agent"
  }
 }

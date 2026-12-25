@@ -1,4 +1,8 @@
 {
+ "21ar/open-ui": {
+  "first_seen": "2026-12-25",
+  "category": "设计/UI"
+ },
  "2dust/v2rayN": {
   "first_seen": "2026-10-25",
   "category": "桌面应用"
@@ -34,6 +38,10 @@
  "Anduin2017/HowToCook": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "Bndrwe/bob": {
+  "first_seen": "2026-12-25",
+  "category": "其他"
  },
  "BryceYuuu/RUN": {
   "first_seen": "2026-11-24",
@@ -227,6 +235,10 @@
   "first_seen": "2026-10-30",
   "category": "AI/机器学习"
  },
+ "QwenLM/Qwen-SVG": {
+  "first_seen": "2026-12-25",
+  "category": "AI/机器学习"
+ },
  "RMvdesi/obsidian-prism": {
   "first_seen": "2026-12-09",
   "category": "设计/UI"
@@ -383,6 +395,10 @@
   "first_seen": "2026-12-16",
   "category": "AI/机器学习"
  },
+ "codeWithNitish01/OpenUltron": {
+  "first_seen": "2026-12-25",
+  "category": "桌面应用"
+ },
  "codecrafters-io/build-your-own-x": {
   "first_seen": "2026-11-10",
   "category": "学习资源"
@@ -474,6 +490,10 @@
  "freeCodeCamp/freeCodeCamp": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "future-agi/omega": {
+  "first_seen": "2026-12-25",
+  "category": "AI/机器学习"
  },
  "garrytan/gstack": {
   "first_seen": "2026-10-25",
