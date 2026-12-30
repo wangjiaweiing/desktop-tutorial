@@ -111,6 +111,10 @@
   "first_seen": "2026-10-25",
   "category": "数据分析"
  },
+ "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+  "first_seen": "2026-12-30",
+  "category": "其他"
+ },
  "HKUDS/Game-Anything": {
   "first_seen": "2026-12-09",
   "category": "学习资源"
@@ -206,6 +210,10 @@
  "Misakago/langcore-live2d-studio": {
   "first_seen": "2026-12-24",
   "category": "设计/UI"
+ },
+ "NVlabs/nanolize": {
+  "first_seen": "2026-12-30",
+  "category": "AI/机器学习"
  },
  "NationalSecurityAgency/ghidra": {
   "first_seen": "2026-11-21",
@@ -335,6 +343,10 @@
   "first_seen": "2026-12-23",
   "category": "其他"
  },
+ "anomalyco/bloodshot": {
+  "first_seen": "2026-12-30",
+  "category": "其他"
+ },
  "anomalyco/opencode": {
   "first_seen": "2026-10-25",
   "category": "AI/机器学习"
@@ -402,6 +414,10 @@
  "codecrafters-io/build-your-own-x": {
   "first_seen": "2026-11-10",
   "category": "学习资源"
+ },
+ "context-dot-dev/blood-browser": {
+  "first_seen": "2026-12-30",
+  "category": "爬虫/自动化"
  },
  "d3/d3": {
   "first_seen": "2026-10-25",
@@ -490,6 +506,10 @@
  "freeCodeCamp/freeCodeCamp": {
   "first_seen": "2026-10-25",
   "category": "学习资源"
+ },
+ "fursonek/smooth": {
+  "first_seen": "2026-12-30",
+  "category": "桌面应用"
  },
  "future-agi/omega": {
   "first_seen": "2026-12-25",
@@ -1138,6 +1158,10 @@
  "yangshun/tech-interview-handbook": {
   "first_seen": "2026-12-23",
   "category": "学习资源"
+ },
+ "yetone/alma": {
+  "first_seen": "2026-12-30",
+  "category": "AI/机器学习"
  },
  "yihui-dev/awesome-opus5-5-videos": {
   "first_seen": "2026-10-25",

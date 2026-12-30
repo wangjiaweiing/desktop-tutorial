@@ -29,6 +29,7 @@ GitHub 趋势雷达 · 数据采集器
 from __future__ import annotations
 
 import base64
+import http.client
 import json
 import os
 import re
@@ -200,7 +201,10 @@ def api_get(url: str, accept: str = JSON_ACCEPT, retries: int = 4):
                 continue
             detail = exc.read().decode("utf-8", "replace")[:200]
             raise RuntimeError(f"HTTP {exc.code} {url} :: {detail}") from exc
-        except (urllib.error.URLError, socket.timeout, TimeoutError) as exc:
+        except (urllib.error.URLError, socket.timeout, TimeoutError,
+                http.client.IncompleteRead, ConnectionResetError) as exc:
+            # IncompleteRead 属 HTTPException 而非 URLError，需显式纳入重试，
+            # 否则大响应在链路中途截断时不会触发退避重试。
             if attempt == retries - 1:
                 raise RuntimeError(f"网络失败：{url} :: {exc}") from exc
             time.sleep(2 * (attempt + 1))

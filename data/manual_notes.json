@@ -1603,5 +1603,41 @@
   "summary": "面向 AI 智能体的单文件 3D 建模与渲染引擎，无依赖，含 CPU 路径追踪，速度远超 Blender。",
   "usage": "单行命令安装后由智能体调用",
   "by": "agent"
+ },
+ "fursonek/smooth": {
+  "category": "桌面应用",
+  "summary": "Rust 编写的 Windows 11 替代外壳，将任务栏、开始菜单、窗口切换与快捷设置集成到一条悬浮玻璃栏。",
+  "usage": "下载安装包后替换系统任务栏",
+  "by": "agent"
+ },
+ "yetone/alma": {
+  "category": "AI/机器学习",
+  "summary": "跨平台 AI 智能体图形客户端，把 Claude Code、Codex 等会话汇成聊天，可在桌面或手机回复。",
+  "usage": "下载各平台安装包即可使用",
+  "by": "agent"
+ },
+ "anomalyco/bloodshot": {
+  "category": "其他",
+  "summary": "用 Blood 编写的代码化电影制作套件，将建模、路径追踪、动效、剪辑与混音合并到同一套代码，逐帧确定性渲染。",
+  "usage": "按文档写脚本并编译成可执行文件",
+  "by": "agent"
+ },
+ "context-dot-dev/blood-browser": {
+  "category": "爬虫/自动化",
+  "summary": "用 Blood 从零写的单文件无头浏览器，不含 Chromium，面向抓取与自动化，兼容主流控制协议。",
+  "usage": "下载单文件后按文档调用接口",
+  "by": "agent"
+ },
+ "NVlabs/nanolize": {
+  "category": "AI/机器学习",
+  "summary": "英伟达开源的代码生成视频框架，让智能体用代码搭建 3D 场景、动画与配乐，把文字提纲渲染成影片。",
+  "usage": "按文档安装后用智能体生成影片",
+  "by": "agent"
+ },
+ "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+  "category": "其他",
+  "summary": "为 OPPO Pad Mini 移植原生 macOS，提供启动镜像、装机与双系统指南及触控适配。",
+  "usage": "按文档校验镜像后刷入设备",
+  "by": "agent"
  }
 }
